@@ -163,7 +163,7 @@ def executar_git(diretorio_base: str, mensagem_commit: str) -> None:
             print("⚠️ Falha ao criar commit local.")
         return
 
-    remote_url = os.getenv("PREFLIGHT_REMOTE_URL", "https://github.com/IgorAbade14/PreFlight_1.0.git")
+    remote_url = os.getenv("PREFLIGHT_REMOTE_URL", "https://github.com/IgorAbade14/PreFlight_V1.0.git")
 
     try:
         remote_atual = subprocess.run(
