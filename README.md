@@ -20,6 +20,7 @@ Se algo estiver incorreto, a CLI interrompe o processo e evita que erros cheguem
 - Processamento de dados e formatos: JSON, YAML
 - Integração com sistema: os, sys, subprocess, datetime
 - Controle de versionamento: Git e GitHub Actions
+- CLI Development
 
 ---
 
@@ -39,6 +40,10 @@ O fluxo do PreFlight é dividido em etapas bem definidas:
       [Automação Git: add, commit e push]
                  ↓
            [Repositório remoto GitHub]
+                 ↓
+          [GitHub Actions Runner]
+                 ↓
+           [Pipeline Approved ✅]
 ```
 
 ---
@@ -139,9 +144,13 @@ Durante o desenvolvimento deste projeto, foram consolidados conceitos importante
 
 Este projeto está sob a licença MIT. Sinta-se à vontade para clonar, adaptar e utilizar em seus próprios projetos.
 
-## Ambiente de teste
+---
+
+## Laboratório de testes
 
 https://github.com/IgorAbade14/PreFlight-Test
+
+---
 
 ## 👨‍💻 Desenvolvido por:
 https://github.com/IgorAbade14
