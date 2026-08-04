@@ -146,14 +146,18 @@ Este projeto está sob a licença MIT. Sinta-se à vontade para clonar, adaptar 
 
 ---
 
-## Laboratório de testes
+## 🏭 Laboratório de testes
 
 https://github.com/IgorAbade14/PreFlight-Test
 
 ---
 
 ## 👨‍💻 Desenvolvido por:
-https://github.com/IgorAbade14
-https://www.linkedin.com/in/igorabade14/
+
+Igor Abade - DevOps
+
+[![GitHub](https://shields.io)](https://github.com/IgorAbade14)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/igorabade14/)
+
 
 
