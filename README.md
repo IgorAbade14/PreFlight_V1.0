@@ -1,6 +1,7 @@
 # 🛫 PreFlight CLI
 
 Valide seu código, arquivos obrigatórios e dependências localmente antes que a pipeline no GitHub Actions quebre.
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) [![PreFlight Pipeline Test](https://github.com/IgorAbade14/PreFlight_V1.0/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/IgorAbade14/PreFlight_V1.0/actions/workflows/ci-cd.yml)
 
 ## 🎯 Objetivo
 
