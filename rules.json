@@ -1,0 +1,10 @@
+{
+  "nome_projeto": "PreFlight CLI",
+  "arquivos_obrigatorios": [
+    "main.py",
+    "rules.json",
+    "README.md",
+    "requirements.txt"
+  ],
+  "validar_sintaxe_yaml": true
+}
